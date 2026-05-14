@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+</head>
+
+<body>
+
+    <div id="login-card">
+        <h2>Bem vindo</h2>
+
+        <p>Usuário</p>
+        <input type="text" id="usuario" placeholder="Digite seu usuário" /><br><br>
+
+        <p>Senha</p>
+        <input type="password" id="senha" placeholder="Digite sua senha" /><br><br>
+
+        <button id="btn-login" onclick="tentarLogin()">Entrar</button>
+
+        <p id="tentativas-msg"></p>
+        <p id="erro-msg" display:none;">Usuário ou senha incorretos.</p>
+        <p id="sucesso-msg" display:none;">Login realizado com sucesso!</p>
+        <div id="bloqueio-box" style="display:none;">
+            <p> Conta bloqueada! Tente novamente</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
